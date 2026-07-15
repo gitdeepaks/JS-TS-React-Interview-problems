@@ -1,3 +1,4 @@
+import TaskCard from "../taskcard/task-card";
 import "./taskcolumn.css";
 
 const TaskColumn = ({ title, icon }) => {
@@ -7,6 +8,7 @@ const TaskColumn = ({ title, icon }) => {
         <img src={icon} alt="icon" className="task_column_icons" />
         {title}
       </h2>
+      <TaskCard />
     </section>
   );
 };
