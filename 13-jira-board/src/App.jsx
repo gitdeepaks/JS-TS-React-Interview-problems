@@ -1,5 +1,5 @@
 import "./App.css";
-import Taskform from "./components/task/task-form";
+import Taskform from "./components/taskform/task-form";
 import TaskColumn from "./components/TaskColumn/task-colum";
 
 import closedIcon from "./assets/closedIcon.png";
