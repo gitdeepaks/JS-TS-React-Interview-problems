@@ -8,7 +8,7 @@ const Taskform = () => {
   console.log(task, status);
 
   const handleTask = (e) => {
-    setTask(e.target.value.Tag);
+    setTask(e.target.value);
   };
 
   const handleStatusChange = (e) => {
